@@ -1,0 +1,7 @@
+﻿db_config.py
+set_password.py
+.env
+venv/
+__pycache__/
+*.pyc
+.vscode/
